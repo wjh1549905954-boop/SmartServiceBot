@@ -1,0 +1,33 @@
+# SmartServiceBot - 依赖包列表
+# 自动生成自 pyproject.toml
+
+# 核心依赖
+playwright>=1.52.0
+websockets>=10.4
+requests>=2.28.0
+pyside6>=6.5.0
+lancedb>=0.25.0
+pydantic>=2.5.0
+pyqt6-fluent-widgets>=1.9.0
+sqlalchemy>=2.0.43
+openai>=1.109.1
+agno>=2.3.4
+pillow>=12.0.0
+tantivy>=0.25.1
+aiofiles>=25.1.0
+pandas>=2.1.0,<2.3.0
+numpy>=1.24.0,<2.0.0
+loguru>=0.7.0
+pypdf>=3.0.0
+openpyxl>=3.1.5
+python-docx>=1.2.0
+volcengine>=1.0.209
+aiohttp>=3.13.2
+
+# 构建依赖（可选）
+# pyinstaller>=6.0.0
+
+# 开发依赖（可选）
+# pytest>=7.0.0
+# black>=23.0.0
+# flake8>=6.0.0

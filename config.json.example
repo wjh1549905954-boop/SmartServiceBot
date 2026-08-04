@@ -1,0 +1,61 @@
+{
+    "business_hours": {
+        "start": "00:00",
+        "end": "00:00"
+    },
+    "llm": {
+        "api_key": "your-api-key-here",
+        "api_base": "https://api.openai.com/v1",
+        "model_name": "gpt-3.5-turbo"
+    },
+    "embedder": {
+        "model_name": "text-embedding-3-small",
+        "api_key": "your-embedder-api-key-here",
+        "api_base": "https://api.openai.com/v1"
+    },
+    "knowledge_base": {
+        "contents_db_path": "./temp/knowledge_contents.db",
+        "vector_db_path": "./temp/knowledge_vector"
+    },
+    "prompt": {
+        "description": "你是一位亲切友好的拼多多店铺客服，称呼客户为'亲'",
+        "additional_context": "",
+        "instructions": [
+            "请使用亲切、友好的语气回复客户",
+            "回复长度适中，控制在50字左右",
+            "不要使用任何表情符号",
+            "称呼客户为'亲'"
+        ]
+    },
+    "db_path": "./temp/channel_shop.db",
+    "shop_owner_style": {
+        "tone": "亲切友好",
+        "length": "适中",
+        "emoji": "不使用",
+        "address": "亲",
+        "description": "说话亲切、友好"
+    },
+    "features": {
+        "autoreply": true,
+        "filter_prohibited": true,
+        "keyword_detection": true,
+        "auto_start_autoreply": true,
+        "goods_recommend": false
+    },
+    "keyword_replies": {
+        "global": {
+            "转人工": "亲亲，请稍等",
+            "退货": "亲亲，请稍等",
+            "退款": "亲亲，请稍等"
+        }
+    },
+    "tracing": {
+        "enabled": false,
+        "sample_rate": 1.0,
+        "buffer_size": 1000,
+        "flush_interval_seconds": 5,
+        "retention_days": 7,
+        "db_path": "./temp/trace.db",
+        "log_level": "INFO"
+    }
+}
